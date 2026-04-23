@@ -1,0 +1,40 @@
+{
+  "categories": [
+    {
+      "id": "react",
+      "name": "React.js",
+      "description": "React 框架核心概念与最佳实践",
+      "icon": "⚛️",
+      "color": "from-blue-500 to-cyan-500",
+      "questionCount": 0,
+      "difficulty": "初级-高级"
+    },
+    {
+      "id": "vue",
+      "name": "Vue.js",
+      "description": "Vue.js 框架相关知识",
+      "icon": "🟢",
+      "color": "from-green-500 to-emerald-500",
+      "questionCount": 0,
+      "difficulty": "初级-高级"
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "description": "JavaScript 语言核心与 ES6+ 新特性",
+      "icon": "💛",
+      "color": "from-yellow-500 to-orange-500",
+      "questionCount": 0,
+      "difficulty": "初级-高级"
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "description": "TypeScript 类型系统与高级用法",
+      "icon": "🔷",
+      "color": "from-blue-600 to-indigo-600",
+      "questionCount": 0,
+      "difficulty": "初级-高级"
+    }
+  ]
+}

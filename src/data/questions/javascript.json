@@ -1,0 +1,22 @@
+{
+  "categoryId": "javascript",
+  "version": "1.0.0",
+  "lastUpdated": "2025-04-23",
+  "questions": [
+    {
+      "id": "js-001",
+      "type": "single",
+      "question": "以下哪个方法可以将 JSON 字符串转换为 JavaScript 对象？",
+      "options": [
+        "JSON.stringify()",
+        "JSON.parse()",
+        "JSON.convert()",
+        "JSON.toObject()"
+      ],
+      "answer": "JSON.parse()",
+      "explanation": "JSON.parse() 用于将 JSON 字符串解析为 JavaScript 对象，JSON.stringify() 用于将 JavaScript 对象转换为 JSON 字符串。",
+      "difficulty": "初级",
+      "tags": ["json", "基础"]
+    }
+  ]
+}

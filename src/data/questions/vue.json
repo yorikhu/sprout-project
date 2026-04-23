@@ -1,0 +1,22 @@
+{
+  "categoryId": "vue",
+  "version": "1.0.0",
+  "lastUpdated": "2025-04-23",
+  "questions": [
+    {
+      "id": "vue-001",
+      "type": "single",
+      "question": "Vue 3 中用于定义响应式数据的 API 是？",
+      "options": [
+        "reactive",
+        "ref",
+        "computed",
+        "以上都是"
+      ],
+      "answer": "以上都是",
+      "explanation": "Vue 3 提供了多种响应式 API：ref 用于定义基本类型的响应式数据，reactive 用于定义对象类型的响应式数据，computed 用于计算属性。",
+      "difficulty": "初级",
+      "tags": ["composition-api", "响应式", "基础"]
+    }
+  ]
+}

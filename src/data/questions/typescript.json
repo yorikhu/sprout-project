@@ -1,0 +1,22 @@
+{
+  "categoryId": "typescript",
+  "version": "1.0.0",
+  "lastUpdated": "2025-04-23",
+  "questions": [
+    {
+      "id": "ts-001",
+      "type": "single",
+      "question": "TypeScript 中用于定义联合类型的符号是？",
+      "options": [
+        "&",
+        "|",
+        "^",
+        "~"
+      ],
+      "answer": "|",
+      "explanation": "TypeScript 中使用 | 符号定义联合类型，例如：type Status = 'success' | 'error' | 'loading'。& 符号用于定义交叉类型。",
+      "difficulty": "初级",
+      "tags": ["类型系统", "基础"]
+    }
+  ]
+}
